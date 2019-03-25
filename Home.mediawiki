@@ -6,6 +6,3 @@
 '''Project page: Project Title: fifthrepos - Banking Application'''
 :: Use the initial banking application project code for further development. the project needs to develop the code to include money transfer between the cheque and investment account involve charges.  Use the branching feature in Git so that the development can be branched (in parallel) for <b>feat_cheque1</b> and <b>feat_investment1</b> be carried by two developers.
 
-'''Memeber page: Members'''
-::[||Collaborators||John Smith(Student 1)||Jack Jones(Student 2)||
-||Responsibilities||
